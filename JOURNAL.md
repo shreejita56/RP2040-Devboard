@@ -19,3 +19,21 @@ then after that I added the crystal oscillator circuit and the decoupling capaci
 then I added the RP-2040 symbol and added all the important labels onto it after that I added 2 set of 9 pin connectors and added labels onto it in such a manner that it turns out to be ease for us while we rout <br><img width="702" height="437" alt="image" src="https://github.com/user-attachments/assets/56ea58da-da95-4db9-bd55-0d85f7c22087" />
 <br>
 
+## December  20  -   3.5 hour
+### Making the PCB Layout 
+
+So I started up with the PCB layout and this is how it looked <br> <img width="346" height="363" alt="Screenshot 2026-12-20 215407" src="https://github.com/user-attachments/assets/54a571a6-cc4b-4b99-9a89-990abe640675" />
+<br>
+Then I started organizing components to it's circuits . first I organized the USB-C and connectors <br><img width="410" height="475" alt="Screenshot 2026-12-20 215838" src="https://github.com/user-attachments/assets/4463af2f-e7d8-4b62-988d-dc641b1d960a" />
+<br> then I went with few changes but it didn't worked out <br><img width="352" height="415" alt="Screenshot 2026-12-20 215915" src="https://github.com/user-attachments/assets/c49ef97e-aeec-43aa-b646-33bbd4ac80ea" />
+<br> then I made the circuit of each set of components  and this is how it looks <br><img width="780" height="557" alt="Screenshot 2026-12-20 220555" src="https://github.com/user-attachments/assets/3a5861db-5e74-44eb-8a21-895751eb5b13" />
+<br>
+then one by one I started organizing the componts onto the PCB set . First I added the oscillator circuit   <br><img width="437" height="573" alt="Screenshot 2026-12-20 220829" src="https://github.com/user-attachments/assets/f153e255-9d87-4a7c-a2da-aab109dc41c2" />
+ <br> then the voltage regulator <br>  <img width="472" height="508" alt="Screenshot 2026-12-20 220943" src="https://github.com/user-attachments/assets/690996f9-8f04-4b3b-8c51-f12d83f73fc8" /> then rest of the flash and other things <br><img width="467" height="528" alt="Screenshot 2026-12-20 221401" src="https://github.com/user-attachments/assets/1bd7d532-3573-45d1-9e5a-323b645a7902" />
+<br> and after few more changes this is how it looks finally because I had to look out for space for clean routs as well <br><img width="516" height="515" alt="Screenshot 2026-12-20 222013" src="https://github.com/user-attachments/assets/60900a19-7f77-4762-8a18-4fa0085c5892" />
+<br>
+
+
+
+<br>
+<br><br><br><br>
