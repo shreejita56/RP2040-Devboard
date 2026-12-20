@@ -64,7 +64,7 @@ then I added the fillzones onto it and this is how it looks <br><img width="675"
 <br>
 
 
-## December  20  -   2.25 hour
+## December  21  -   2.25 hour
 ###  Solving all the disconnections and DRC the board 
 So I had a look onto the board and it had a lot of disconnections
 <br><img width="281" height="331" alt="Screenshot 2026-12-21 012234" src="https://github.com/user-attachments/assets/d8bf7144-5ee1-422e-8d94-fa69440829f7" />
@@ -78,8 +78,20 @@ and in same way I solved all the disconnections , I had to make changes onto man
 <br> <img width="852" height="665" alt="Screenshot 2026-12-21 013352" src="https://github.com/user-attachments/assets/ae4841f7-85ac-4d73-a892-f390a987353a" />
 <br><img width="807" height="741" alt="Screenshot 2026-12-21 013400" src="https://github.com/user-attachments/assets/25cfde56-f0fe-4bd5-8339-68f0a8e773ff" />
 
+## December  21  -   1.0 hour
+###  added everthing to  github and BOM/README
+
+So I organized ever important file related to the project and pushed it onto github then I made the BOM.csv and then made the proper readme 
+<br><img width="1862" height="922" alt="Screenshot 2026-12-21 022009" src="https://github.com/user-attachments/assets/812d45d4-df51-46f6-9ecc-b408852ae4cc" />
+<br>
+
+### Doing research about RP2040 -   2.25 hour
+### Making the Schematics  -   5.25 hour
+### Making the PCB Layout  -    3.5 hour
+### Finalizing the PCB Layout  -   0.75 hour
+### Routing the PCB  - 3.5 hour
+###  Solving all the disconnections and DRC the board -   2.25 hour
+###  added everthing to  github and BOM/README -   1.0 hour
+### Total - 18.5 hour
 
 
-
-
-<br><br><br><br>
