@@ -47,7 +47,7 @@ and the main MCU is the RP2040 chip , we also have a dedicated flash memory and 
 | Manual Assembly | Manual assembly fee | 1 | $0.10 |
 | Packaging Fee | Packaging fee | 1 | $0.50 |
 | Shipping | Shipping charge | 1 | $11.75 |
-| **Grand Total** | **$82.35** |
+| **Grand Total** ||| **$82.35** |
 
 
 
