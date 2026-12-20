@@ -40,5 +40,28 @@ So First I added the boundary and curved it edges then I started adding text Inf
 <br><img width="577" height="650" alt="Screenshot 2026-12-20 225945" src="https://github.com/user-attachments/assets/48c2f132-9337-4469-b063-41a6b91530f9" />
 <br><img width="730" height="758" alt="Screenshot 2026-12-20 225954" src="https://github.com/user-attachments/assets/e0a3a355-6998-4ea1-b770-2ed2ba3a41dc" />
 
+## December  20-21   - 3.5 hour
+### Routing the PCB 
+
+So I started with routed the differential pair <br> <img width="746" height="766" alt="Screenshot 2026-12-21 004050" src="https://github.com/user-attachments/assets/26482e60-c35a-49b3-a0fb-109d28f08653" />
+<br> then I routed the voltage regulator circuit and the oscillator  <br> <img width="613" height="608" alt="Screenshot 2026-12-21 004458" src="https://github.com/user-attachments/assets/de5fa650-1768-466c-9472-caac7c51bd5e" />
+<br>
+after that I routed the Flash memory <br> <img width="1293" height="633" alt="Screenshot 2026-12-21 005145" src="https://github.com/user-attachments/assets/46de9949-d747-463f-a46b-5e5ccc4b98d6" />
+<br> this didn't worked So I routed it back again <br> <img width="1001" height="517" alt="Screenshot 2026-12-21 005320" src="https://github.com/user-attachments/assets/d90eb82f-be94-4fc7-a745-30701666eb73" />
+<br>
+then I routed more of the left connections and this is how the board looks for now <br><img width="600" height="591" alt="Screenshot 2026-12-21 005351" src="https://github.com/user-attachments/assets/eea435ca-7a51-4dbf-a3a8-5c8a1a9341f2" />
+<br>
+Then I started routing the RP2040 to the Connectors on the right side <br> <img width="695" height="612" alt="Screenshot 2026-12-21 005610" src="https://github.com/user-attachments/assets/2dfa6620-7213-40d2-92e3-83f2f9d0bbee" />
+<br> then I routed all the left side connectors as well <br><img width="783" height="775" alt="Screenshot 2026-12-21 010143" src="https://github.com/user-attachments/assets/50ca70a7-a236-436a-80b2-a45e34b8c97f" />
+<br>
+then I did more of the miss connections <br><img width="1136" height="625" alt="Screenshot 2026-12-21 010545" src="https://github.com/user-attachments/assets/435300c3-0e39-4d30-87e5-5a8e376dc6cc" />
+<br><img width="340" height="416" alt="Screenshot 2026-12-21 010907" src="https://github.com/user-attachments/assets/85d78535-d5cb-4862-a5a9-8b018859c004" />
+<br>
+
+and this is how the PCB looks for now <br> <img width="843" height="768" alt="Screenshot 2026-12-21 011030" src="https://github.com/user-attachments/assets/e258a780-62f9-4638-a655-65bce44f6a14" />
+<br>
+then I added the fillzones onto it and this is how it looks <br><img width="675" height="562" alt="Screenshot 2026-12-21 011136" src="https://github.com/user-attachments/assets/cce34fd0-3df9-47d9-8d7d-4c1cdd9d1fd3" />
+<br>
+
 
 <br><br><br><br>
