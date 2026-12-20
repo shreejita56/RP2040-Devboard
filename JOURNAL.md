@@ -33,7 +33,12 @@ then one by one I started organizing the componts onto the PCB set . First I add
 <br> and after few more changes this is how it looks finally because I had to look out for space for clean routs as well <br><img width="516" height="515" alt="Screenshot 2026-12-20 222013" src="https://github.com/user-attachments/assets/60900a19-7f77-4762-8a18-4fa0085c5892" />
 <br>
 
+## December  20  -   0.75 hour
+### Finalizing the PCB Layout
+
+So First I added the boundary and curved it edges then I started adding text Infront of each connector pin specifying which connection it is connected to then after all that I added a text LOGO in the back side and this is the final look. <br> <img width="552" height="648" alt="Screenshot 2026-12-20 225936" src="https://github.com/user-attachments/assets/2879c738-2d54-40dc-b21d-964c50f3d634" />
+<br><img width="577" height="650" alt="Screenshot 2026-12-20 225945" src="https://github.com/user-attachments/assets/48c2f132-9337-4469-b063-41a6b91530f9" />
+<br><img width="730" height="758" alt="Screenshot 2026-12-20 225954" src="https://github.com/user-attachments/assets/e0a3a355-6998-4ea1-b770-2ed2ba3a41dc" />
 
 
-<br>
 <br><br><br><br>
