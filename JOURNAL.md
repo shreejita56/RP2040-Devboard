@@ -64,4 +64,22 @@ then I added the fillzones onto it and this is how it looks <br><img width="675"
 <br>
 
 
+## December  20  -   2.25 hour
+###  Solving all the disconnections and DRC the board 
+So I had a look onto the board and it had a lot of disconnections
+<br><img width="281" height="331" alt="Screenshot 2026-12-21 012234" src="https://github.com/user-attachments/assets/d8bf7144-5ee1-422e-8d94-fa69440829f7" />
+<br><img width="896" height="560" alt="Screenshot 2026-12-21 012245" src="https://github.com/user-attachments/assets/4531a1fb-29e9-4324-8f28-2ba78585d544" />
+<br> SO I started solving them one by one <br> <img width="1056" height="721" alt="Screenshot 2026-12-21 012255" src="https://github.com/user-attachments/assets/95d57445-fd9c-473b-8d52-b2b6bc78d9d0" />
+ <br> <img width="703" height="382" alt="Screenshot 2026-12-21 012558" src="https://github.com/user-attachments/assets/8f2c0b2f-17b6-4a25-965e-74120a0b5e16" />
+<br>
+and in same way I solved all the disconnections , I had to make changes onto many routs as there wasn't any space to rout but ya in the end I solved all of that after that I DRC the board still there were few errors , So I solved them and this is how the board looks now <br> <img width="708" height="700" alt="Screenshot 2026-12-21 013641" src="https://github.com/user-attachments/assets/47b5084b-f638-41d8-b9cb-64e994e8f853" />
+<br><img width="833" height="695" alt="Screenshot 2026-12-21 013339" src="https://github.com/user-attachments/assets/a5ff538d-be5b-4878-aebc-3af0c01f2165" />
+
+<br> <img width="852" height="665" alt="Screenshot 2026-12-21 013352" src="https://github.com/user-attachments/assets/ae4841f7-85ac-4d73-a892-f390a987353a" />
+<br><img width="807" height="741" alt="Screenshot 2026-12-21 013400" src="https://github.com/user-attachments/assets/25cfde56-f0fe-4bd5-8339-68f0a8e773ff" />
+
+
+
+
+
 <br><br><br><br>
